@@ -1,4 +1,4 @@
-/* tttair — переключение языка (RU в самой разметке, EN и UZ здесь) и кнопки «Копировать».
+/* holoraze — переключение языка (RU в самой разметке, EN и UZ здесь) и кнопки «Копировать».
    Ничего не отправляет: выбор языка хранится только в браузере (localStorage). */
 (function () {
   "use strict";
@@ -16,9 +16,9 @@
       "tut.soonH": "Coming soon",
       "sha.p": "The SHA-256 fingerprint changes if even one byte of the file changes. If the fingerprint of your download doesn’t match this one, the file has been tampered with — don’t install it.",
       "sha.how": "How to check: on Windows, open PowerShell in the file’s folder and run <code>Get-FileHash .\\file-name</code>; on Mac, run <code>shasum -a 256 file-name</code> in Terminal.",
-      "foot.license": "© 2026 tttair. The plugins may not be modified, renamed or resold. The terms of use for each plugin are in its license.",
-      "foot.author": "Author: tttair",
-      "foot.official": "Official files are only on this site, tttair.github.io. If someone offers the plugin for download elsewhere, the file may have been tampered with.",
+      "foot.license": "© 2026 holoraze. The plugins may not be modified, renamed or resold. The terms of use for each plugin are in its license.",
+      "foot.author": "Author: holoraze",
+      "foot.official": "Official files are only on this site. If someone offers the plugin for download elsewhere, the file may have been tampered with.",
       "inst.w1": "Run {p}-Setup and click “Install”. The plugin is added to all three apps at once; no admin rights needed.",
       "inst.w2": "If a blue “Windows protected your PC” window appears, click “More info”, then “Run anyway”. Windows shows this for any program without a paid signature.",
       "inst.w3": "Restart Premiere Pro, After Effects or DaVinci Resolve.",
@@ -30,7 +30,7 @@
       "inst.m4": "Restart the app and open the panel the same way as on Windows.",
       "inst.mDel": "To remove: run “Uninstall {p}.command” from the same folder.",
 
-      "home.title": "tttair — smart birds for your timeline",
+      "home.title": "holoraze — smart birds for your timeline",
       "home.h1": "Smart birds for your timeline",
       "home.lead": "Plugins for Premiere Pro, After Effects and DaVinci Resolve. Each bird takes over one tedious job: sorting footage, finding missing files, checking a video before delivery.",
       "home.tlLabel": "Plugins on a timeline",
@@ -101,9 +101,9 @@
       "tut.soonH": "Tez orada",
       "sha.p": "Faylning birorta bayti o‘zgarsa ham, SHA-256 izi o‘zgaradi. Yuklab olingan faylning izi shu iz bilan mos kelmasa, fayl almashtirilgan — uni o‘rnatmang.",
       "sha.how": "Qanday tekshirish: Windows’da fayl turgan papkada PowerShell’ni oching va <code>Get-FileHash .\\fayl-nomi</code> buyrug‘ini bajaring, Mac’da Terminal’da <code>shasum -a 256 fayl-nomi</code> buyrug‘ini bajaring.",
-      "foot.license": "© 2026 tttair. Plaginlarni o‘zgartirish, nomini almashtirish va qayta sotish mumkin emas. Har bir plaginning foydalanish shartlari — uning litsenziyasida.",
-      "foot.author": "Muallif: tttair",
-      "foot.official": "Rasmiy fayllar faqat shu saytda — tttair.github.io. Plaginni boshqa joydan yuklab olishni taklif qilishsa, fayl almashtirilgan bo‘lishi mumkin.",
+      "foot.license": "© 2026 holoraze. Plaginlarni o‘zgartirish, nomini almashtirish va qayta sotish mumkin emas. Har bir plaginning foydalanish shartlari — uning litsenziyasida.",
+      "foot.author": "Muallif: holoraze",
+      "foot.official": "Rasmiy fayllar faqat shu saytda. Plaginni boshqa joydan yuklab olishni taklif qilishsa, fayl almashtirilgan bo‘lishi mumkin.",
       "inst.w1": "{p}-Setup’ni ishga tushiring va «O‘rnatish» tugmasini bosing. Plagin birdaniga uchala dasturga o‘rnatiladi, administrator huquqlari kerak emas.",
       "inst.w2": "«Windows kompyuteringizni himoya qildi» degan ko‘k oyna chiqsa, «Batafsil», keyin «Baribir ishga tushirish» tugmasini bosing. Windows pullik imzosiz har qanday dasturda shunday oyna chiqaradi.",
       "inst.w3": "Premiere Pro, After Effects yoki DaVinci Resolve’ni qayta ishga tushiring.",
@@ -115,7 +115,7 @@
       "inst.m4": "Dasturni qayta ishga tushiring va panelni Windows’dagidek oching.",
       "inst.mDel": "O‘chirish: shu papkadagi «Uninstall {p}.command» faylini ishga tushiring.",
 
-      "home.title": "tttair — taymlayningiz uchun aqlli qushlar",
+      "home.title": "holoraze — taymlayningiz uchun aqlli qushlar",
       "home.h1": "Taymlayningiz uchun aqlli qushlar",
       "home.lead": "Premiere Pro, After Effects va DaVinci Resolve uchun plaginlar. Har bir qush bitta zerikarli vazifani o‘z zimmasiga oladi: manba fayllarni saralash, yo‘qolgan fayllarni topish, rolikni topshirishdan oldin tekshirish.",
       "home.tlLabel": "Taymlayndagi plaginlar",
@@ -176,7 +176,7 @@
   };
 
   var LANGS = ["ru", "en", "uz"];
-  var KEY = "tttair.lang";
+  var KEY = "holoraze.lang";
   var RU = {};
   var nodes = document.querySelectorAll("[data-i18n]");
   var ariaNodes = document.querySelectorAll("[data-i18n-aria]");
