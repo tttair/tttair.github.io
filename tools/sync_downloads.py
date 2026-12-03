@@ -8,6 +8,8 @@ import os
 import re
 import shutil
 import sys
+import time
+import zipfile
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLUGINS = {
@@ -40,6 +42,26 @@ def sha256(path):
     return h.hexdigest()
 
 
+def make_win_zip(exe_path, zip_path):
+    """Архив с одним .exe. Если в старом архиве тот же .exe — не трогаем его:
+    у браузеров доверие копится к конкретному файлу, новый архив начал бы с нуля."""
+    name = os.path.basename(exe_path)
+    with open(exe_path, "rb") as f:
+        data = f.read()
+    if os.path.exists(zip_path):
+        try:
+            with zipfile.ZipFile(zip_path) as z:
+                if z.namelist() == [name] and z.read(name) == data:
+                    return
+        except zipfile.BadZipFile:
+            pass
+    zi = zipfile.ZipInfo(name, date_time=time.localtime(os.path.getmtime(exe_path))[:6])
+    zi.compress_type = zipfile.ZIP_DEFLATED
+    zi.external_attr = 0o644 << 16
+    with zipfile.ZipFile(zip_path, "w") as z:
+        z.writestr(zi, data, compresslevel=9)
+
+
 def sync(pid):
     p = PLUGINS[pid]
     n = re.escape(p["name"])
@@ -49,15 +71,21 @@ def sync(pid):
         sys.exit("%s: версии .exe (%s) и .zip (%s) не совпадают" % (p["name"], v1, v2))
     out = os.path.join(SITE, "downloads", pid)
     os.makedirs(out, exist_ok=True)
+    winzip = "%s-Windows-%s.zip" % (p["name"], v1)
     for f in os.listdir(out):
-        if f not in (exe, zip_):
+        if f not in (winzip, zip_):
             os.remove(os.path.join(out, f))
     info = {"version": v1}
-    for kind, f in (("win", exe), ("mac", zip_)):
-        dst = os.path.join(out, f)
-        shutil.copy2(os.path.join(p["dist"], f), dst)
-        info[kind + "-size"] = os.path.getsize(dst)
-        info[kind + "-sha"] = sha256(dst)
+    # Windows: .exe внутри .zip — голый .exe браузеры блокируют чаще.
+    # Отпечаток на сайте — у самого .exe (его же пишет «Контрольные суммы» плагина).
+    src_exe = os.path.join(p["dist"], exe)
+    make_win_zip(src_exe, os.path.join(out, winzip))
+    info["win-size"] = os.path.getsize(os.path.join(out, winzip))
+    info["win-sha"] = sha256(src_exe)
+    dst = os.path.join(out, zip_)
+    shutil.copy2(os.path.join(p["dist"], zip_), dst)
+    info["mac-size"] = os.path.getsize(dst)
+    info["mac-sha"] = sha256(dst)
 
     for page in PAGES:
         path = os.path.join(SITE, page)
@@ -65,6 +93,7 @@ def sync(pid):
             html = fh.read()
         # ссылки на файлы: меняем только имя файла, путь (downloads/ или ../downloads/) остаётся
         html = re.sub(n + r"-Setup-\d+(?:\.\d+)*\.exe", exe, html)
+        html = re.sub(n + r"-Windows-\d+(?:\.\d+)*\.zip", winzip, html)
         html = re.sub(n + r"-Mac-\d+(?:\.\d+)*\.zip", zip_, html)
         # версия и отпечатки — текст внутри элементов с data-rel
         for field in ("version", "win-sha", "mac-sha"):
@@ -76,7 +105,7 @@ def sync(pid):
                           r"\g<1>%d\g<2>%d КБ\g<3>" % (b, max(1, round(b / 1024))), html)
         with open(path, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(html)
-    print("%s %s: %s (%d байт), %s (%d байт)" % (p["name"], v1, exe, info["win-size"], zip_, info["mac-size"]))
+    print("%s %s: %s (%d байт), %s (%d байт)" % (p["name"], v1, winzip, info["win-size"], zip_, info["mac-size"]))
 
 
 for pid in (sys.argv[1:] or list(PLUGINS)):
