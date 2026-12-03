@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="galka.title">Galka — проверка перед сдачей для Premiere Pro, After Effects и DaVinci Resolve</title>
+<meta name="description" content="Galka проверяет таймлайн перед сдачей: пропавшие файлы, чёрные кадры, вспышки, стоки с вотермаркой. Бесплатно, для Windows и Mac.">
+<meta property="og:title" content="Galka — бесплатный плагин для монтажёров">
+<meta property="og:image" content="https://tttair.github.io/assets/galka.png">
+<link rel="icon" href="../assets/galka-64.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-p="Galka">
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="../">tttair</a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="../#plugins" data-i18n="nav.plugins">Плагины</a>
+      <a href="../#tutorials" data-i18n="nav.tutorials">Видеоуроки</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Язык / Language / Til">
+      <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+    </div>
+  </header>
+
+  <main>
+    <a class="back" href="../" data-i18n="allPlugins">Все плагины</a>
+    <div class="p-hero">
+      <img class="tile" src="../assets/galka.webp" alt="Galka" width="340" height="340">
+      <div>
+        <h1>Galka</h1>
+        <p class="lead" data-i18n="galka.lead">Проверка перед сдачей для Premiere Pro, After Effects и DaVinci Resolve. Одна кнопка — и Galka показывает то, что обычно находит клиент уже после сдачи.</p>
+        <div class="dlbox">
+          <div class="btns">
+            <a class="btn btn-dl" href="../downloads/galka/Galka-Setup-1.0.0.exe" download><span data-i18n="dl.win">Скачать для Windows</span><small>.exe, <span data-rel="galka.win-size" data-bytes="352256">344 КБ</span></small></a>
+            <a class="btn btn-dl" href="../downloads/galka/Galka-Mac-1.0.0.zip" download><span data-i18n="dl.mac">Скачать для Mac</span><small>.zip, <span data-rel="galka.mac-size" data-bytes="52063">51 КБ</span></small></a>
+          </div>
+          <p class="meta"><span data-i18n="version">Версия</span> <span data-rel="galka.version">1.0.0</span>. <span data-i18n="galka.req">Windows 10/11 или macOS 10.14+. Premiere Pro 2019+, After Effects 2019+, DaVinci Resolve 18+.</span></p>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <h2 data-i18n="galka.howH">Как работает</h2>
+      <ol class="steps">
+        <li data-i18n="galka.how1">Откройте секвенцию, композицию или таймлайн. Если знаете, куда сдаёте, выберите площадку.</li>
+        <li data-i18n="galka.how2">Нажмите «Проверить». Красное — ошибки, которые сломают сдачу, жёлтое — то, на что стоит взглянуть.</li>
+        <li data-i18n="galka.how3">Клик по строке ставит плейхед на место ошибки. Если что-то сделано специально, нажмите «Это нормально» — Galka запомнит это для проекта.</li>
+        <li data-i18n="galka.how4">«Сохранить отчёт» запишет текстовый файл: короткую справку для клиента и полный список для команды.</li>
+      </ol>
+      <p class="note" data-i18n="galka.readonly">Galka только читает проект и ничего в нём не меняет.</p>
+    </section>
+
+    <section>
+      <h2 data-i18n="galka.checksH">Что проверяет</h2>
+      <ul class="checks">
+        <li data-i18n="galka.c1">Пропавшие файлы, в том числе внутри вложенных секвенций, и прокси без оригинала</li>
+        <li data-i18n="galka.c2">Чёрные щели в 1–5 кадров там, где в итоговой картинке ничего нет</li>
+        <li data-i18n="galka.c3">Чёрное в начале короче секунды</li>
+        <li data-i18n="galka.c4">Скрытые видеодорожки и заглушённые аудиодорожки с клипами</li>
+        <li data-i18n="galka.c5">Выключенный клип, под которым пусто</li>
+        <li data-i18n="galka.c6">In и Out секвенции, которые обрезают экспорт</li>
+        <li data-i18n="galka.c7">Вспышки — обрезок в 1–2 кадра того же клипа, что рядом</li>
+        <li data-i18n="galka.c8">Превью стоков с вотермаркой, маленькие стоки и рипы с YouTube</li>
+        <li data-i18n="galka.c9">Маркеры со словами TODO, правка, заменить, ???</li>
+        <li data-i18n="galka.c10">Хвост звука: звук идёт на 1–12 кадров дольше картинки</li>
+        <li data-i18n="galka.c11">Забытые клипы далеко после конца монтажа</li>
+        <li data-i18n="galka.c12">В After Effects: забытый Solo, ошибки и выключенные выражения, рабочая область, которая обрезает рендер</li>
+        <li data-i18n="galka.c13">Площадка: размер кадра, соотношение сторон, частота кадров и хронометраж (для ТВ — ровно до кадра)</li>
+      </ul>
+      <p class="note" data-i18n="galka.not">Galka не проверяет громкость звука, орфографию в титрах и то, что вшито в само видео: это по-прежнему нужно смотреть глазами.</p>
+    </section>
+
+    <section>
+      <h2 data-i18n="tutH">Видеоурок</h2>
+      <div class="monitor">
+        <div class="monitor-screen"><p><b data-i18n="tut.soonH">Скоро в эфире</b><span data-i18n="tut.galka">Здесь появится видеоурок: установка, первая проверка и отчёт для клиента.</span></p></div>
+        <div class="monitor-bar" aria-hidden="true"><span class="tc">00:00:00:00</span><span>Program</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="installH">Установка</h2>
+      <div class="cols2">
+        <div>
+          <h3>Windows</h3>
+          <ol class="steps">
+            <li data-i18n="inst.w1">Запустите Galka-Setup и нажмите «Установить». Плагин встанет сразу во все три программы, права администратора не нужны.</li>
+            <li data-i18n="inst.w2">Если появится синее окно «Windows защитила ваш компьютер», нажмите «Подробнее», затем «Выполнить в любом случае». Так Windows встречает программы без платной подписи.</li>
+            <li data-i18n="inst.w3">Перезапустите Premiere Pro, After Effects или DaVinci Resolve.</li>
+            <li data-i18n="inst.w4">Откройте панель: в Premiere и After Effects — Window → Extensions → Galka, в Resolve — Workspace → Scripts → Galka.</li>
+          </ol>
+          <p class="note" data-i18n="inst.wDel">Удалить: Параметры → Приложения → Galka → Удалить.</p>
+        </div>
+        <div>
+          <h3>Mac</h3>
+          <ol class="steps">
+            <li data-i18n="inst.m1">Распакуйте архив и откройте папку «Galka for Mac».</li>
+            <li data-i18n="inst.m2">Дважды кликните «Install Galka.command».</li>
+            <li data-i18n="inst.m3">Если macOS напишет «Apple не удалось подтвердить…», нажмите «Готово» (не «В Корзину»). Откройте Терминал, напечатайте bash и пробел, перетащите файл в окно и нажмите Enter.</li>
+            <li data-i18n="inst.m4">Перезапустите программу и откройте панель так же, как на Windows.</li>
+          </ol>
+          <p class="note" data-i18n="inst.mDel">Удалить: запустите «Uninstall Galka.command» из той же папки.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="shaH">Проверка файла</h2>
+      <p data-i18n="sha.p">Отпечаток SHA-256 меняется, если в файле изменить хоть один байт. Если отпечаток скачанного файла не совпадает с этим — файл подменён, не устанавливайте его.</p>
+      <div class="sha">
+        <div class="sha-row"><div><b>Galka-Setup-<span data-rel="galka.version">1.0.0</span>.exe</b><code id="sha-galka-win" data-rel="galka.win-sha">d627a6ad802caa50b998796b9045590ca88fbea792adbe222636d194b2ac39f9</code></div><button class="copy" type="button" data-copy="sha-galka-win" data-i18n="copy">Копировать</button></div>
+        <div class="sha-row"><div><b>Galka-Mac-<span data-rel="galka.version">1.0.0</span>.zip</b><code id="sha-galka-mac" data-rel="galka.mac-sha">85f86870f208a4c13a18ca50337fef87557e8685174608ce032f13da808e50f2</code></div><button class="copy" type="button" data-copy="sha-galka-mac" data-i18n="copy">Копировать</button></div>
+      </div>
+      <p class="note" data-i18n="sha.how">Как проверить: на Windows откройте PowerShell в папке с файлом и выполните <code>Get-FileHash .\имя-файла</code>, на Mac — <code>shasum -a 256 имя-файла</code> в Терминале.</p>
+    </section>
+
+    <section>
+      <h2 data-i18n="otherH">Другие плагины</h2>
+      <a class="other" href="../soroka/">
+        <img class="tile" src="../assets/soroka.webp" alt="" width="96" height="96">
+        <span><b>Soroka</b><span data-i18n="soroka.short">Порядок в проекте и на диске</span></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p data-i18n="foot.license">© 2026 tttair. Все плагины бесплатные: их можно использовать в любой работе, в том числе коммерческой. Изменять, переименовывать и продавать плагины нельзя.</p>
+    <p data-i18n="foot.official">Официальные файлы есть только на этом сайте — tttair.github.io. Если плагин предлагают скачать где-то ещё, файл может быть подменён.</p>
+    <p data-i18n="foot.author">Автор: tttair</p>
+  </footer>
+</div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

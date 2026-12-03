@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="home.title">tttair — бесплатные плагины для монтажёров</title>
+<meta name="description" content="Soroka и Galka — бесплатные плагины для Premiere Pro, After Effects и DaVinci Resolve. Без интернета и без ИИ.">
+<meta property="og:title" content="tttair — бесплатные плагины для монтажёров">
+<meta property="og:description" content="Soroka и Galka для Premiere Pro, After Effects и DaVinci Resolve.">
+<meta property="og:image" content="https://tttair.github.io/assets/galka.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="./">tttair</a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#plugins" data-i18n="nav.plugins">Плагины</a>
+      <a href="#tutorials" data-i18n="nav.tutorials">Видеоуроки</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Язык / Language / Til">
+      <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1 data-i18n="home.h1">Бесплатные плагины для монтажёров</h1>
+      <p class="lead" data-i18n="home.lead">Для Premiere Pro, After Effects и DaVinci Resolve. Работают без интернета и без ИИ: проект и файлы остаются только у вас.</p>
+
+      <!-- Таймлайн: каждый плагин — клип на своей дорожке. Как в Premiere, V1 внизу. -->
+      <div class="tl" aria-label="Плагины на таймлайне" data-i18n-aria="home.tlLabel">
+        <div class="tl-ruler" aria-hidden="true">
+          <span style="left:0%">00:00:00:00</span><span style="left:20%">00:00:05:00</span><span style="left:40%">00:00:10:00</span><span style="left:60%">00:00:15:00</span><span style="left:80%">00:00:20:00</span>
+        </div>
+        <div class="tl-track">
+          <span class="tl-name" aria-hidden="true">V3</span>
+          <div class="clip clip-empty" style="--in:58%"><span data-i18n="home.next">Здесь будет следующий плагин</span></div>
+        </div>
+        <div class="tl-track">
+          <span class="tl-name" aria-hidden="true">V2</span>
+          <a class="clip clip-galka" style="--in:30%" href="galka/">
+            <img src="assets/galka-64.png" alt="" width="80" height="80">
+            <span class="txt"><b>Galka</b><small data-i18n="galka.short">Проверка перед сдачей</small></span>
+          </a>
+        </div>
+        <div class="tl-track">
+          <span class="tl-name" aria-hidden="true">V1</span>
+          <a class="clip clip-soroka" style="--in:8px" href="soroka/">
+            <img src="assets/soroka-64.png" alt="" width="80" height="80">
+            <span class="txt"><b>Soroka</b><small data-i18n="soroka.short">Порядок в проекте и на диске</small></span>
+          </a>
+        </div>
+        <span class="playhead" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <section id="plugins">
+      <h2 data-i18n="nav.plugins">Плагины</h2>
+
+      <article class="plugin plugin-soroka">
+        <a href="soroka/" tabindex="-1" aria-hidden="true"><img class="tile" src="assets/soroka.webp" alt="" width="220" height="220"></a>
+        <div>
+          <h3><a href="soroka/">Soroka</a></h3>
+          <p data-i18n="soroka.about">Раскладывает проект по папкам, собирает файлы на диске в одну папку по структуре проекта и подключает обратно пропавшие файлы.</p>
+          <ul class="feats">
+            <li data-i18n="soroka.f1">Сортировка по камерам, ориентации кадра и типам файлов</li>
+            <li data-i18n="soroka.f2">Сбор файлов из Загрузок, Telegram и с других дисков в папку проекта</li>
+            <li data-i18n="soroka.f3">Перелинковка Media Offline, а в Premiere — и композиций After Effects</li>
+          </ul>
+          <div class="btns">
+            <a class="btn btn-dl" href="downloads/soroka/Soroka-Setup-1.12.0.exe" download><span data-i18n="dl.win">Скачать для Windows</span><small>.exe, <span data-rel="soroka.win-size" data-bytes="476672">466 КБ</span></small></a>
+            <a class="btn btn-dl" href="downloads/soroka/Soroka-Mac-1.12.0.zip" download><span data-i18n="dl.mac">Скачать для Mac</span><small>.zip, <span data-rel="soroka.mac-size" data-bytes="83665">82 КБ</span></small></a>
+            <a class="btn btn-line" href="soroka/"><span data-i18n="more">Подробнее и установка</span><small><span data-i18n="version">Версия</span> <span data-rel="soroka.version">1.12.0</span></small></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="plugin plugin-galka">
+        <a href="galka/" tabindex="-1" aria-hidden="true"><img class="tile" src="assets/galka.webp" alt="" width="220" height="220"></a>
+        <div>
+          <h3><a href="galka/">Galka</a></h3>
+          <p data-i18n="galka.about">Перед сдачей смотрит таймлайн и показывает то, что обычно находит клиент уже после сдачи. Клик по строке — и плейхед на месте ошибки.</p>
+          <ul class="feats">
+            <li data-i18n="galka.f1">Чёрные щели в 1–5 кадров, вспышки, хвосты звука, забытые клипы</li>
+            <li data-i18n="galka.f2">Пропавшие файлы, превью стоков с вотермаркой, маркеры «TODO» и «правка»</li>
+            <li data-i18n="galka.f3">Сверка с площадкой: Reels и Shorts, YouTube, ТВ-ролик 15, 20 или 30 секунд</li>
+          </ul>
+          <div class="btns">
+            <a class="btn btn-dl" href="downloads/galka/Galka-Setup-1.0.0.exe" download><span data-i18n="dl.win">Скачать для Windows</span><small>.exe, <span data-rel="galka.win-size" data-bytes="352256">344 КБ</span></small></a>
+            <a class="btn btn-dl" href="downloads/galka/Galka-Mac-1.0.0.zip" download><span data-i18n="dl.mac">Скачать для Mac</span><small>.zip, <span data-rel="galka.mac-size" data-bytes="52063">51 КБ</span></small></a>
+            <a class="btn btn-line" href="galka/"><span data-i18n="more">Подробнее и установка</span><small><span data-i18n="version">Версия</span> <span data-rel="galka.version">1.0.0</span></small></a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section aria-labelledby="facts-h">
+      <h2 id="facts-h" data-i18n="home.factsH">Что общего у всех плагинов</h2>
+      <div class="facts">
+        <div><b data-i18n="home.fact1h">Бесплатно</b><span data-i18n="home.fact1">Можно пользоваться в любой работе, в том числе коммерческой.</span></div>
+        <div><b data-i18n="home.fact2h">Без интернета и ИИ</b><span data-i18n="home.fact2">Плагины ничего не отправляют в сеть и не собирают данные.</span></div>
+        <div><b data-i18n="home.fact3h">Три программы</b><span data-i18n="home.fact3">Один установщик ставит плагин сразу в Premiere Pro, After Effects и DaVinci Resolve. Windows и Mac.</span></div>
+      </div>
+    </section>
+
+    <section id="tutorials">
+      <h2 data-i18n="nav.tutorials">Видеоуроки</h2>
+      <div class="monitor">
+        <div class="monitor-screen">
+          <p><b data-i18n="tut.soonH">Скоро в эфире</b><span data-i18n="tut.soon">Здесь появятся короткие уроки по каждому плагину: как установить, с чего начать и приёмы для ежедневной работы.</span></p>
+        </div>
+        <div class="monitor-bar" aria-hidden="true"><span class="tc">00:00:00:00</span><span>Program</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p data-i18n="foot.license">© 2026 tttair. Все плагины бесплатные: их можно использовать в любой работе, в том числе коммерческой. Изменять, переименовывать и продавать плагины нельзя.</p>
+    <p data-i18n="foot.official">Официальные файлы есть только на этом сайте — tttair.github.io. Если плагин предлагают скачать где-то ещё, файл может быть подменён.</p>
+    <p data-i18n="foot.author">Автор: tttair</p>
+  </footer>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

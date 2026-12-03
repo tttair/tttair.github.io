@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="soroka.title">Soroka — порядок в проекте для Premiere Pro, After Effects и DaVinci Resolve</title>
+<meta name="description" content="Soroka раскладывает проект по папкам, собирает файлы на диске и подключает пропавшие. Бесплатно, для Windows и Mac.">
+<meta property="og:title" content="Soroka — бесплатный плагин для монтажёров">
+<meta property="og:image" content="https://tttair.github.io/assets/soroka.png">
+<link rel="icon" href="../assets/soroka-64.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-p="Soroka">
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="../">tttair</a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="../#plugins" data-i18n="nav.plugins">Плагины</a>
+      <a href="../#tutorials" data-i18n="nav.tutorials">Видеоуроки</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Язык / Language / Til">
+      <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+    </div>
+  </header>
+
+  <main>
+    <a class="back" href="../" data-i18n="allPlugins">Все плагины</a>
+    <div class="p-hero">
+      <img class="tile" src="../assets/soroka.webp" alt="Soroka" width="340" height="340">
+      <div>
+        <h1>Soroka</h1>
+        <p class="lead" data-i18n="soroka.lead">Порядок в проекте и на диске для Premiere Pro, After Effects и DaVinci Resolve. Сорока тащит в гнездо всё нужное и раскладывает по полочкам — Soroka делает то же с вашим проектом.</p>
+        <div class="dlbox">
+          <div class="btns">
+            <a class="btn btn-dl" href="../downloads/soroka/Soroka-Setup-1.12.0.exe" download><span data-i18n="dl.win">Скачать для Windows</span><small>.exe, <span data-rel="soroka.win-size" data-bytes="476672">466 КБ</span></small></a>
+            <a class="btn btn-dl" href="../downloads/soroka/Soroka-Mac-1.12.0.zip" download><span data-i18n="dl.mac">Скачать для Mac</span><small>.zip, <span data-rel="soroka.mac-size" data-bytes="83665">82 КБ</span></small></a>
+          </div>
+          <p class="meta"><span data-i18n="version">Версия</span> <span data-rel="soroka.version">1.12.0</span>. <span data-i18n="soroka.req">Windows 10/11 или macOS 10.14+ (Intel и Apple Silicon). Premiere Pro 2019+, After Effects 2019+, DaVinci Resolve 18.5+ (бесплатный и Studio).</span></p>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <h2 data-i18n="whatH">Что умеет</h2>
+      <div class="cols3">
+        <div>
+          <h3 data-i18n="soroka.sortH">Сортировка</h3>
+          <p data-i18n="soroka.sort">Раскладывает проект по папкам: секвенции, видео, озвучка, SFX, музыка, графика, 3D. Видео делится по камерам (DJI, Sony, GoPro, iPhone) и на горизонтальное, вертикальное и квадратное, если в проекте есть разные. «Предпросмотр» ничего не меняет, «Вернуть как было» отменяет сортировку.</p>
+        </div>
+        <div>
+          <h3 data-i18n="soroka.collectH">Сбор файлов</h3>
+          <p data-i18n="soroka.collect">Раскладывает файлы на диске так же, как папки в проекте, и переключает проект на новые места. Файлы из Загрузок, Telegram и временных папок собираются сразу, другие диски — по вашей галочке. Можно перемещать вместо копирования, «Вернуть пути» вернёт всё обратно.</p>
+        </div>
+        <div>
+          <h3 data-i18n="soroka.relinkH">Перелинковка</h3>
+          <p data-i18n="soroka.relink">Если файлы пропали (Media Offline), выберите папку или целый диск: Soroka найдёт их по имени и подключит. Если одно имя нашлось в нескольких местах, плагин не гадает, а показывает варианты. В Premiere так же чинятся композиции After Effects (Dynamic Link).</p>
+        </div>
+      </div>
+      <p class="note" data-i18n="soroka.backup">Перед каждым изменением Soroka делает бэкап: в Premiere и After Effects — папка _Soroka_backups рядом с проектом, в DaVinci Resolve — файл .drp в «Документы/Soroka_backups».</p>
+    </section>
+
+    <section>
+      <h2 data-i18n="tutH">Видеоурок</h2>
+      <div class="monitor">
+        <div class="monitor-screen"><p><b data-i18n="tut.soonH">Скоро в эфире</b><span data-i18n="tut.one">Здесь появится видеоурок: установка, первая сортировка и сбор файлов.</span></p></div>
+        <div class="monitor-bar" aria-hidden="true"><span class="tc">00:00:00:00</span><span>Program</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="installH">Установка</h2>
+      <div class="cols2">
+        <div>
+          <h3>Windows</h3>
+          <ol class="steps">
+            <li data-i18n="inst.w1">Запустите Soroka-Setup и нажмите «Установить». Плагин встанет сразу во все три программы, права администратора не нужны.</li>
+            <li data-i18n="inst.w2">Если появится синее окно «Windows защитила ваш компьютер», нажмите «Подробнее», затем «Выполнить в любом случае». Так Windows встречает программы без платной подписи.</li>
+            <li data-i18n="inst.w3">Перезапустите Premiere Pro, After Effects или DaVinci Resolve.</li>
+            <li data-i18n="inst.w4">Откройте панель: в Premiere и After Effects — Window → Extensions → Soroka, в Resolve — Workspace → Scripts → Soroka.</li>
+          </ol>
+          <p class="note" data-i18n="inst.wDel">Удалить: Параметры → Приложения → Soroka → Удалить.</p>
+        </div>
+        <div>
+          <h3>Mac</h3>
+          <ol class="steps">
+            <li data-i18n="inst.m1">Распакуйте архив и откройте папку «Soroka for Mac».</li>
+            <li data-i18n="inst.m2">Дважды кликните «Install Soroka.command».</li>
+            <li data-i18n="inst.m3">Если macOS напишет «Apple не удалось подтвердить…», нажмите «Готово» (не «В Корзину»). Откройте Терминал, напечатайте bash и пробел, перетащите файл в окно и нажмите Enter.</li>
+            <li data-i18n="inst.m4">Перезапустите программу и откройте панель так же, как на Windows.</li>
+          </ol>
+          <p class="note" data-i18n="inst.mDel">Удалить: запустите «Uninstall Soroka.command» из той же папки.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="shaH">Проверка файла</h2>
+      <p data-i18n="sha.p">Отпечаток SHA-256 меняется, если в файле изменить хоть один байт. Если отпечаток скачанного файла не совпадает с этим — файл подменён, не устанавливайте его.</p>
+      <div class="sha">
+        <div class="sha-row"><div><b>Soroka-Setup-<span data-rel="soroka.version">1.12.0</span>.exe</b><code id="sha-soroka-win" data-rel="soroka.win-sha">7051978d8de767694350cd14f1f3210ce8b214daec2ff993272cf2415dcb009f</code></div><button class="copy" type="button" data-copy="sha-soroka-win" data-i18n="copy">Копировать</button></div>
+        <div class="sha-row"><div><b>Soroka-Mac-<span data-rel="soroka.version">1.12.0</span>.zip</b><code id="sha-soroka-mac" data-rel="soroka.mac-sha">34540ece9eed2c9517624297c02d85780fad153aecf142db960a1e174e70509e</code></div><button class="copy" type="button" data-copy="sha-soroka-mac" data-i18n="copy">Копировать</button></div>
+      </div>
+      <p class="note" data-i18n="sha.how">Как проверить: на Windows откройте PowerShell в папке с файлом и выполните <code>Get-FileHash .\имя-файла</code>, на Mac — <code>shasum -a 256 имя-файла</code> в Терминале.</p>
+    </section>
+
+    <section>
+      <h2 data-i18n="otherH">Другие плагины</h2>
+      <a class="other" href="../galka/">
+        <img class="tile" src="../assets/galka.webp" alt="" width="96" height="96">
+        <span><b>Galka</b><span data-i18n="galka.short">Проверка перед сдачей</span></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p data-i18n="foot.license">© 2026 tttair. Все плагины бесплатные: их можно использовать в любой работе, в том числе коммерческой. Изменять, переименовывать и продавать плагины нельзя.</p>
+    <p data-i18n="foot.official">Официальные файлы есть только на этом сайте — tttair.github.io. Если плагин предлагают скачать где-то ещё, файл может быть подменён.</p>
+    <p data-i18n="foot.author">Автор: tttair</p>
+  </footer>
+</div>
+<script src="../assets/site.js"></script>
+</body>
+</html>
