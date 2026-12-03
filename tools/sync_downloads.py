@@ -86,6 +86,13 @@ def sync(pid):
     shutil.copy2(os.path.join(p["dist"], zip_), dst)
     info["mac-size"] = os.path.getsize(dst)
     info["mac-sha"] = sha256(dst)
+    # Номер последней версии для проверки обновлений: плагины раз в сутки скачивают только этот файл
+    # и показывают кнопку «Обновить до …», если версия новее установленной.
+    vpath = os.path.join(SITE, pid, "version.json")
+    vtext = '{"version": "%s"}\n' % v1
+    if not os.path.exists(vpath) or open(vpath, encoding="utf-8").read() != vtext:
+        with open(vpath, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(vtext)
 
     for page in PAGES:
         path = os.path.join(SITE, page)

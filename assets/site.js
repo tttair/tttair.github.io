@@ -16,6 +16,7 @@
       "dl.hint": "If your browser says “Suspicious download blocked”, open that message and confirm the download. Browsers treat any new program without a paid signature this way. The SHA-256 fingerprint below confirms the file is original.",
       "dl.hintHome": "If your browser says “Suspicious download blocked”, open that message and confirm the download. Browsers treat any new program without a paid signature this way. SHA-256 fingerprints to verify the files are on each plugin’s page.",
       "sha.inZip": "— inside the Windows archive",
+      "inst.upd": "Updates: when a new version is out, an “Update to …” button appears at the bottom of the panel. It opens this page: download the new version and install it over the old one.",
       "tut.soonH": "Coming soon",
       "sha.p": "The SHA-256 fingerprint changes if even one byte of the file changes. If the fingerprint of your download doesn’t match this one, the file has been tampered with — don’t install it.",
       "sha.how": "How to check: on Windows, open PowerShell in the file’s folder and run <code>Get-FileHash .\\file-name</code>; on Mac, run <code>shasum -a 256 file-name</code> in Terminal.",
@@ -39,7 +40,7 @@
       "home.tlLabel": "Plugins on a timeline",
       "home.next": "The next plugin goes here",
       "home.factsH": "What every plugin has in common",
-      "home.fact2h": "No internet, no AI", "home.fact2": "The plugins send nothing online and collect no data.",
+      "home.fact2h": "Work offline, no AI", "home.fact2": "They send nothing about you or your project and collect no data. Once a day they go online only to check the latest version number, and you can turn that off.",
       "home.fact3h": "Three apps", "home.fact3": "One installer adds the plugin to Premiere Pro, After Effects and DaVinci Resolve at once. Windows and Mac.",
       "tut.soon": "Short tutorials for every plugin will appear here: how to install, where to start, and tricks for everyday work.",
 
@@ -104,6 +105,7 @@
       "dl.hint": "Agar brauzer «Shubhali yuklab olish bloklandi» deb yozsa, shu xabarni oching va yuklab olishni tasdiqlang. Brauzerlar pullik imzosiz har qanday yangi dasturni shunday kutib oladi. Fayl asl ekanini quyidagi SHA-256 izi tasdiqlaydi.",
       "dl.hintHome": "Agar brauzer «Shubhali yuklab olish bloklandi» deb yozsa, shu xabarni oching va yuklab olishni tasdiqlang. Brauzerlar pullik imzosiz har qanday yangi dasturni shunday kutib oladi. Fayllarni tekshirish uchun SHA-256 izlari — har bir plagin sahifasida.",
       "sha.inZip": "— Windows arxivi ichida",
+      "inst.upd": "Yangilanishlar: yangi versiya chiqqanda panel pastida «… versiyasiga yangilash» tugmasi paydo bo‘ladi. U shu sahifani ochadi: yangi versiyani yuklab oling va eskisining ustidan o‘rnating.",
       "tut.soonH": "Tez orada",
       "sha.p": "Faylning birorta bayti o‘zgarsa ham, SHA-256 izi o‘zgaradi. Yuklab olingan faylning izi shu iz bilan mos kelmasa, fayl almashtirilgan — uni o‘rnatmang.",
       "sha.how": "Qanday tekshirish: Windows’da fayl turgan papkada PowerShell’ni oching va <code>Get-FileHash .\\fayl-nomi</code> buyrug‘ini bajaring, Mac’da Terminal’da <code>shasum -a 256 fayl-nomi</code> buyrug‘ini bajaring.",
@@ -127,7 +129,7 @@
       "home.tlLabel": "Taymlayndagi plaginlar",
       "home.next": "Bu yerda keyingi plagin bo‘ladi",
       "home.factsH": "Barcha plaginlarning umumiy jihatlari",
-      "home.fact2h": "Internetsiz va SI’siz", "home.fact2": "Plaginlar internetga hech narsa yubormaydi va ma’lumot yig‘maydi.",
+      "home.fact2h": "Internetsiz va SI’siz ishlaydi", "home.fact2": "Siz va loyihangiz haqida hech narsa yubormaydi va ma’lumot yig‘maydi. Kuniga bir marta faqat yangi versiya raqamini bilish uchun internetga kiradi — buni o‘chirib qo‘yish mumkin.",
       "home.fact3h": "Uchta dastur", "home.fact3": "Bitta o‘rnatuvchi plaginni birdaniga Premiere Pro, After Effects va DaVinci Resolve’ga o‘rnatadi. Windows va Mac.",
       "tut.soon": "Bu yerda har bir plagin bo‘yicha qisqa darslar paydo bo‘ladi: qanday o‘rnatish, nimadan boshlash va kundalik ish uchun usullar.",
 
