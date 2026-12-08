@@ -37,18 +37,18 @@
         <p class="lead" data-i18n="soroka.lead">Порядок в проекте и на диске для Premiere Pro, After Effects и DaVinci Resolve. Сорока тащит в гнездо всё нужное и раскладывает по полочкам — Soroka делает то же с вашим проектом.</p>
         <div class="dlbox">
           <div class="btns">
-            <a class="btn btn-dl" href="../downloads/soroka/Soroka-Windows-1.14.1.zip" download><span data-i18n="dl.win">Скачать для Windows</span><small>.zip, <span data-rel="soroka.win-size" data-bytes="410084">400 КБ</span></small></a>
-            <a class="btn btn-dl" href="../downloads/soroka/Soroka-Mac-1.14.1.zip" download><span data-i18n="dl.mac">Скачать для Mac</span><small>.zip, <span data-rel="soroka.mac-size" data-bytes="89225">87 КБ</span></small></a>
+            <a class="btn btn-dl" href="../downloads/soroka/Soroka-Windows-1.15.0.zip" download><span data-i18n="dl.win">Скачать для Windows</span><small>.zip, <span data-rel="soroka.win-size" data-bytes="423017">413 КБ</span></small></a>
+            <a class="btn btn-dl" href="../downloads/soroka/Soroka-Mac-1.15.0.zip" download><span data-i18n="dl.mac">Скачать для Mac</span><small>.zip, <span data-rel="soroka.mac-size" data-bytes="101867">99 КБ</span></small></a>
           </div>
           <p class="hint" data-i18n="dl.hint">Если браузер пишет «Подозрительное скачивание заблокировано», откройте это сообщение и подтвердите скачивание. Так браузеры встречают любые новые программы без платной подписи. Что файл оригинальный, подтверждает отпечаток SHA-256 ниже.</p>
-          <p class="meta"><span data-i18n="free.long">Бесплатно, в том числе для коммерческой работы.</span> <span data-i18n="version">Версия</span> <span data-rel="soroka.version">1.14.1</span>. <span data-i18n="soroka.req">Windows 10/11 или macOS 10.14+ (Intel и Apple Silicon). Premiere Pro 2019+, After Effects 2019+, DaVinci Resolve 18.5+ (бесплатный и Studio).</span></p>
+          <p class="meta"><span data-i18n="free.long">Бесплатно, в том числе для коммерческой работы.</span> <span data-i18n="version">Версия</span> <span data-rel="soroka.version">1.15.0</span>. <span data-i18n="soroka.req">Windows 10/11 или macOS 10.14+ (Intel и Apple Silicon). Premiere Pro 2019+, After Effects 2019+, DaVinci Resolve 18.5+ (бесплатный и Studio).</span></p>
         </div>
       </div>
     </div>
 
     <section>
       <h2 data-i18n="whatH">Что умеет</h2>
-      <div class="cols3">
+      <div class="cols3 two">
         <div>
           <h3 data-i18n="soroka.sortH">Сортировка</h3>
           <p data-i18n="soroka.sort">Раскладывает проект по папкам: секвенции, видео, озвучка, SFX, музыка, графика, 3D. Видео делится по камерам (DJI, Sony, GoPro, iPhone) и на горизонтальное, вертикальное и квадратное, если в проекте есть разные. «Предпросмотр» ничего не меняет, «Вернуть как было» отменяет сортировку.</p>
@@ -60,6 +60,10 @@
         <div>
           <h3 data-i18n="soroka.relinkH">Перелинковка</h3>
           <p data-i18n="soroka.relink">Если файлы пропали (Media Offline), выберите папку или целый диск: Soroka найдёт их по имени и подключит. Если одно имя нашлось в нескольких местах, плагин не гадает, а показывает варианты. В Premiere так же чинятся композиции After Effects (Dynamic Link).</p>
+        </div>
+        <div>
+          <h3 data-i18n="soroka.dupsH">Дубли</h3>
+          <p data-i18n="soroka.dups">Находит файлы, которые стоят в проекте несколько раз, и их точные копии под другими именами («клип (1).mp4», то же видео, заново скачанное из Telegram): сравнивает содержимое, а не имена. «Убрать дубли» после подтверждения и бэкапа переключает клипы на одну копию и убирает лишнее из проекта. Файлы на диске не трогаются.</p>
         </div>
       </div>
       <p class="note" data-i18n="soroka.backup">Перед каждым изменением Soroka делает бэкап: в Premiere и After Effects — папка _Soroka_backups рядом с проектом, в DaVinci Resolve — файл .drp в «Документы/Soroka_backups».</p>
@@ -104,8 +108,8 @@
       <h2 data-i18n="shaH">Проверка файла</h2>
       <p data-i18n="sha.p">Отпечаток SHA-256 меняется, если в файле изменить хоть один байт. Если отпечаток скачанного файла не совпадает с этим — файл подменён, не устанавливайте его.</p>
       <div class="sha">
-        <div class="sha-row"><div><b>Soroka-Setup-<span data-rel="soroka.version">1.14.1</span>.exe <span class="muted" data-i18n="sha.inZip">— внутри архива для Windows</span></b><code id="sha-soroka-win" data-rel="soroka.win-sha">7a2e310b84da52f0dc1b52cb97c1b90c9846f9f0b689d0101c29500071746493</code></div><button class="copy" type="button" data-copy="sha-soroka-win" data-i18n="copy">Копировать</button></div>
-        <div class="sha-row"><div><b>Soroka-Mac-<span data-rel="soroka.version">1.14.1</span>.zip</b><code id="sha-soroka-mac" data-rel="soroka.mac-sha">c0614eb46cd1e00de7febe91cccad68f471fe8e493ed24e86cfd3806dfbbfea4</code></div><button class="copy" type="button" data-copy="sha-soroka-mac" data-i18n="copy">Копировать</button></div>
+        <div class="sha-row"><div><b>Soroka-Setup-<span data-rel="soroka.version">1.15.0</span>.exe <span class="muted" data-i18n="sha.inZip">— внутри архива для Windows</span></b><code id="sha-soroka-win" data-rel="soroka.win-sha">05a9d0c4ccde91e4d3350c341120840dcbd2b90abeb61d3f9641a703bb27cbae</code></div><button class="copy" type="button" data-copy="sha-soroka-win" data-i18n="copy">Копировать</button></div>
+        <div class="sha-row"><div><b>Soroka-Mac-<span data-rel="soroka.version">1.15.0</span>.zip</b><code id="sha-soroka-mac" data-rel="soroka.mac-sha">20a9a717a36f9cb8304275a5e0dcf1f225f6b4243bff87e35ed546d494f71232</code></div><button class="copy" type="button" data-copy="sha-soroka-mac" data-i18n="copy">Копировать</button></div>
       </div>
       <p class="note" data-i18n="sha.how">Как проверить: на Windows откройте PowerShell в папке с файлом и выполните <code>Get-FileHash .\имя-файла</code>, на Mac — <code>shasum -a 256 имя-файла</code> в Терминале.</p>
     </section>

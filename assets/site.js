@@ -45,10 +45,11 @@
       "tut.soon": "Short tutorials for every plugin will appear here: how to install, where to start, and tricks for everyday work.",
 
       "soroka.short": "Order in the project and on disk",
-      "soroka.about": "Sorts the project into bins, gathers files on disk into one folder that mirrors the project, and relinks missing files.",
+      "soroka.about": "Sorts the project into bins, gathers files on disk into one folder that mirrors the project, relinks missing files and removes duplicates.",
       "soroka.f1": "Sorting by camera, frame orientation and file type",
       "soroka.f2": "Collects files from Downloads, Telegram and other drives into the project folder",
       "soroka.f3": "Relinks Media Offline files, and in Premiere also After Effects comps",
+      "soroka.f4": "Duplicates: one file imported several times and copies under other names",
       "soroka.title": "Soroka — project order for Premiere Pro, After Effects and DaVinci Resolve",
       "soroka.lead": "Order in the project and on disk for Premiere Pro, After Effects and DaVinci Resolve. A magpie (soroka in Russian) carries everything useful to its nest and puts it in its place — Soroka does the same with your project.",
       "soroka.req": "Windows 10/11 or macOS 10.14+ (Intel and Apple Silicon). Premiere Pro 2019+, After Effects 2019+, DaVinci Resolve 18.5+ (free and Studio).",
@@ -58,6 +59,8 @@
       "soroka.collect": "Lays out files on disk the same way as the bins in the project and points the project to the new locations. Files from Downloads, Telegram and temp folders are collected right away, other drives only if you tick them. You can move files instead of copying, and put everything back to the old paths later.",
       "soroka.relinkH": "Relink",
       "soroka.relink": "If files went missing (Media Offline), pick a folder or a whole drive: Soroka finds them by name and links them back. If one name turns up in several places, the plugin doesn’t guess — it shows you the options. In Premiere it also repairs After Effects comps (Dynamic Link).",
+      "soroka.dupsH": "Duplicates",
+      "soroka.dups": "Finds files that sit in the project several times and their exact copies under other names (“clip (1).mp4”, the same video downloaded again from Telegram) by comparing content, not names. After you confirm and a backup is made, “Remove duplicates” switches clips to one copy and removes the extras from the project. Files on disk are not touched.",
       "soroka.backup": "Soroka makes a backup before every change: in Premiere and After Effects, a _Soroka_backups folder next to the project; in DaVinci Resolve, a .drp file in Documents/Soroka_backups.",
       "tut.one": "A tutorial will appear here: installation, the first sort and collecting files.",
 
@@ -134,10 +137,11 @@
       "tut.soon": "Bu yerda har bir plagin bo‘yicha qisqa darslar paydo bo‘ladi: qanday o‘rnatish, nimadan boshlash va kundalik ish uchun usullar.",
 
       "soroka.short": "Loyihada va diskda tartib",
-      "soroka.about": "Loyihani papkalarga saralaydi, diskdagi fayllarni loyiha tuzilishi bo‘yicha bitta papkaga yig‘adi va yo‘qolgan fayllarni qayta ulaydi.",
+      "soroka.about": "Loyihani papkalarga saralaydi, diskdagi fayllarni loyiha tuzilishi bo‘yicha bitta papkaga yig‘adi, yo‘qolgan fayllarni qayta ulaydi va dublikatlarni tozalaydi.",
       "soroka.f1": "Kameralar, kadr yo‘nalishi va fayl turlari bo‘yicha saralash",
       "soroka.f2": "Yuklanmalar, Telegram va boshqa disklardagi fayllarni loyiha papkasiga yig‘ish",
       "soroka.f3": "Media Offline fayllarni, Premiere’da esa After Effects kompozitsiyalarini ham qayta ulash",
+      "soroka.f4": "Dublikatlar: bir necha marta import qilingan fayl va boshqa nomdagi nusxalar",
       "soroka.title": "Soroka — Premiere Pro, After Effects va DaVinci Resolve uchun loyihada tartib",
       "soroka.lead": "Premiere Pro, After Effects va DaVinci Resolve uchun loyihada va diskda tartib. Zag‘izg‘on (ruschada «soroka») kerakli narsalarni iniga tashib, joy-joyiga qo‘yadi — Soroka ham loyihangiz bilan shunday qiladi.",
       "soroka.req": "Windows 10/11 yoki macOS 10.14+ (Intel va Apple Silicon). Premiere Pro 2019+, After Effects 2019+, DaVinci Resolve 18.5+ (bepul va Studio).",
@@ -147,6 +151,8 @@
       "soroka.collect": "Diskdagi fayllarni xuddi loyihadagi papkalar kabi joylashtiradi va loyihani yangi joylarga ulaydi. Yuklanmalar, Telegram va vaqtinchalik papkalardagi fayllar darhol yig‘iladi, boshqa disklar — siz belgilasangiz. Nusxalash o‘rniga ko‘chirish mumkin, keyin esa hammasini eski joyiga qaytarsa bo‘ladi.",
       "soroka.relinkH": "Qayta ulash",
       "soroka.relink": "Fayllar yo‘qolsa (Media Offline), papka yoki butun diskni tanlang: Soroka ularni nomi bo‘yicha topib, qayta ulaydi. Bitta nom bir necha joyda topilsa, plagin taxmin qilmaydi — variantlarni ko‘rsatadi. Premiere’da After Effects kompozitsiyalari (Dynamic Link) ham tuzatiladi.",
+      "soroka.dupsH": "Dublikatlar",
+      "soroka.dups": "Loyihada bir necha marta turgan fayllarni va ularning boshqa nomdagi aniq nusxalarini topadi («klip (1).mp4», Telegram’dan qayta yuklangan o‘sha video): nomlarini emas, ichini solishtiradi. «Dublikatlarni tozalash» tasdiqlash va zaxira nusxadan keyin kliplarni bitta nusxaga o‘tkazadi va ortiqchasini loyihadan olib tashlaydi. Diskdagi fayllarga tegilmaydi.",
       "soroka.backup": "Har bir o‘zgarishdan oldin Soroka zaxira nusxa oladi: Premiere va After Effects’da — loyiha yonidagi _Soroka_backups papkasi, DaVinci Resolve’da — «Hujjatlar/Soroka_backups» ichidagi .drp fayl.",
       "tut.one": "Bu yerda video dars paydo bo‘ladi: o‘rnatish, birinchi saralash va fayllarni yig‘ish.",
 

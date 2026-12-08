@@ -228,6 +228,7 @@ section { padding: 80px 0 8px; }
 .hint { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 14px 0 0; max-width: 62ch; }
 .cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
 .cols3 p { color: #cfd8e6; }
+.cols3.two { grid-template-columns: repeat(2, 1fr); }
 .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
 .steps { margin: 0; padding-left: 22px; color: #d3dbe7; }
 .steps li { margin: 0 0 10px; padding-left: 4px; max-width: 58ch; }
@@ -256,7 +257,7 @@ kbd, code { font: 14px/1.4 var(--mono); background: var(--glass-2); border-radiu
 @media (max-width: 860px) {
   .p-hero { grid-template-columns: 1fr; gap: 24px; }
   .p-hero .tile { width: 200px; }
-  .cols3, .cols2, .facts { grid-template-columns: 1fr; }
+  .cols3, .cols3.two, .cols2, .facts { grid-template-columns: 1fr; }
   .facts div { padding: 16px 0; border-left: 0; border-top: 1px solid var(--line); }
   .facts div:first-child { border-top: 0; }
   .checks { columns: 1; }
